@@ -1,0 +1,4 @@
+/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles/NanoMaster.dir
+/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles/upload.dir
+/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles/edit_cache.dir
+/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles/rebuild_cache.dir

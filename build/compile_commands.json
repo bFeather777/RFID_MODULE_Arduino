@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build",
+  "command": "/opt/homebrew/bin/avr-g++   -mmcu=atmega328p -DF_CPU=16000000UL -Os -Wall -o CMakeFiles/NanoMaster.dir/main.cpp.obj -c /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/main.cpp",
+  "file": "/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/main.cpp",
+  "output": "CMakeFiles/NanoMaster.dir/main.cpp.obj"
+}
+]
