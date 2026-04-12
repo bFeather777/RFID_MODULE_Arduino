@@ -86,17 +86,81 @@ CMakeFiles/NanoMaster.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NanoMaster.dir/main.cpp.s"
 	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/main.cpp -o CMakeFiles/NanoMaster.dir/main.cpp.s
 
+CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj: CMakeFiles/NanoMaster.dir/flags.make
+CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj: /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532.cpp
+CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj: CMakeFiles/NanoMaster.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj -MF CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj.d -o CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj -c /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532.cpp
+
+CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.i"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532.cpp > CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.i
+
+CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.s"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532.cpp -o CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.s
+
+CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj: CMakeFiles/NanoMaster.dir/flags.make
+CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj: /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C/PN532_I2C.cpp
+CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj: CMakeFiles/NanoMaster.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj -MF CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj.d -o CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj -c /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C/PN532_I2C.cpp
+
+CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.i"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C/PN532_I2C.cpp > CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.i
+
+CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.s"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C/PN532_I2C.cpp -o CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.s
+
+CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj: CMakeFiles/NanoMaster.dir/flags.make
+CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj: /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Wire.cpp
+CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj: CMakeFiles/NanoMaster.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj -MF CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj.d -o CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj -c /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Wire.cpp
+
+CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.i"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Wire.cpp > CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.i
+
+CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.s"
+	/opt/homebrew/bin/avr-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Wire.cpp -o CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.s
+
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj: CMakeFiles/NanoMaster.dir/flags.make
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj: /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.c
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj: CMakeFiles/NanoMaster.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj"
+	/opt/homebrew/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj -MF CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj.d -o CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj -c /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.c
+
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.i"
+	/opt/homebrew/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.c > CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.i
+
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.s"
+	/opt/homebrew/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.c -o CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.s
+
 # Object files for target NanoMaster
 NanoMaster_OBJECTS = \
-"CMakeFiles/NanoMaster.dir/main.cpp.obj"
+"CMakeFiles/NanoMaster.dir/main.cpp.obj" \
+"CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj" \
+"CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj" \
+"CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj" \
+"CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj"
 
 # External object files for target NanoMaster
 NanoMaster_EXTERNAL_OBJECTS =
 
 NanoMaster: CMakeFiles/NanoMaster.dir/main.cpp.obj
+NanoMaster: CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj
+NanoMaster: CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj
+NanoMaster: CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj
+NanoMaster: CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj
 NanoMaster: CMakeFiles/NanoMaster.dir/build.make
 NanoMaster: CMakeFiles/NanoMaster.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable NanoMaster"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable NanoMaster"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/NanoMaster.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

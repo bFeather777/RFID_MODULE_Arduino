@@ -142,6 +142,102 @@ upload/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/upload.dir/build.make CMakeFiles/upload.dir/build
 .PHONY : upload/fast
 
+PN532/PN532.obj: PN532/PN532.cpp.obj
+.PHONY : PN532/PN532.obj
+
+# target to build an object file
+PN532/PN532.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj
+.PHONY : PN532/PN532.cpp.obj
+
+PN532/PN532.i: PN532/PN532.cpp.i
+.PHONY : PN532/PN532.i
+
+# target to preprocess a source file
+PN532/PN532.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.i
+.PHONY : PN532/PN532.cpp.i
+
+PN532/PN532.s: PN532/PN532.cpp.s
+.PHONY : PN532/PN532.s
+
+# target to generate assembly for a file
+PN532/PN532.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.s
+.PHONY : PN532/PN532.cpp.s
+
+PN532_I2C/PN532_I2C.obj: PN532_I2C/PN532_I2C.cpp.obj
+.PHONY : PN532_I2C/PN532_I2C.obj
+
+# target to build an object file
+PN532_I2C/PN532_I2C.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj
+.PHONY : PN532_I2C/PN532_I2C.cpp.obj
+
+PN532_I2C/PN532_I2C.i: PN532_I2C/PN532_I2C.cpp.i
+.PHONY : PN532_I2C/PN532_I2C.i
+
+# target to preprocess a source file
+PN532_I2C/PN532_I2C.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.i
+.PHONY : PN532_I2C/PN532_I2C.cpp.i
+
+PN532_I2C/PN532_I2C.s: PN532_I2C/PN532_I2C.cpp.s
+.PHONY : PN532_I2C/PN532_I2C.s
+
+# target to generate assembly for a file
+PN532_I2C/PN532_I2C.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.s
+.PHONY : PN532_I2C/PN532_I2C.cpp.s
+
+PN532_settings/Wire.obj: PN532_settings/Wire.cpp.obj
+.PHONY : PN532_settings/Wire.obj
+
+# target to build an object file
+PN532_settings/Wire.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj
+.PHONY : PN532_settings/Wire.cpp.obj
+
+PN532_settings/Wire.i: PN532_settings/Wire.cpp.i
+.PHONY : PN532_settings/Wire.i
+
+# target to preprocess a source file
+PN532_settings/Wire.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.i
+.PHONY : PN532_settings/Wire.cpp.i
+
+PN532_settings/Wire.s: PN532_settings/Wire.cpp.s
+.PHONY : PN532_settings/Wire.s
+
+# target to generate assembly for a file
+PN532_settings/Wire.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.s
+.PHONY : PN532_settings/Wire.cpp.s
+
+PN532_settings/utility/twi.obj: PN532_settings/utility/twi.c.obj
+.PHONY : PN532_settings/utility/twi.obj
+
+# target to build an object file
+PN532_settings/utility/twi.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj
+.PHONY : PN532_settings/utility/twi.c.obj
+
+PN532_settings/utility/twi.i: PN532_settings/utility/twi.c.i
+.PHONY : PN532_settings/utility/twi.i
+
+# target to preprocess a source file
+PN532_settings/utility/twi.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.i
+.PHONY : PN532_settings/utility/twi.c.i
+
+PN532_settings/utility/twi.s: PN532_settings/utility/twi.c.s
+.PHONY : PN532_settings/utility/twi.s
+
+# target to generate assembly for a file
+PN532_settings/utility/twi.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NanoMaster.dir/build.make CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.s
+.PHONY : PN532_settings/utility/twi.c.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -176,6 +272,18 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... upload"
 	@echo "... NanoMaster"
+	@echo "... PN532/PN532.obj"
+	@echo "... PN532/PN532.i"
+	@echo "... PN532/PN532.s"
+	@echo "... PN532_I2C/PN532_I2C.obj"
+	@echo "... PN532_I2C/PN532_I2C.i"
+	@echo "... PN532_I2C/PN532_I2C.s"
+	@echo "... PN532_settings/Wire.obj"
+	@echo "... PN532_settings/Wire.i"
+	@echo "... PN532_settings/Wire.s"
+	@echo "... PN532_settings/utility/twi.obj"
+	@echo "... PN532_settings/utility/twi.i"
+	@echo "... PN532_settings/utility/twi.s"
 	@echo "... main.obj"
 	@echo "... main.i"
 	@echo "... main.s"

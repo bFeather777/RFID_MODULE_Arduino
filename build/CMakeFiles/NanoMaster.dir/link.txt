@@ -1,1 +1,1 @@
-/opt/homebrew/bin/avr-g++ -mmcu=atmega328p CMakeFiles/NanoMaster.dir/main.cpp.obj -o NanoMaster
+/opt/homebrew/bin/avr-g++ -mmcu=atmega328p CMakeFiles/NanoMaster.dir/main.cpp.obj CMakeFiles/NanoMaster.dir/PN532/PN532.cpp.obj CMakeFiles/NanoMaster.dir/PN532_I2C/PN532_I2C.cpp.obj CMakeFiles/NanoMaster.dir/PN532_settings/Wire.cpp.obj CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj -o NanoMaster

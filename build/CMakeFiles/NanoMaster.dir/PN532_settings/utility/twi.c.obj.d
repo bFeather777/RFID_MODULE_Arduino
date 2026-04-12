@@ -1,0 +1,25 @@
+CMakeFiles/NanoMaster.dir/PN532_settings/utility/twi.c.obj: \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.c \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/math.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/stdlib.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/include/stddef.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/inttypes.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/include/stdint.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/stdint.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/io.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/sfr_defs.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/iom328p.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/portpins.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/common.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/version.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/fuse.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/lock.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/avr/interrupt.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/util/delay.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/util/delay_basic.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/compat/twi.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/util/twi.h \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Arduino.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/lib/avr-gcc/9/gcc/avr/9.5.0/include/stdbool.h \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/pins_arduino.h \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility/twi.h
