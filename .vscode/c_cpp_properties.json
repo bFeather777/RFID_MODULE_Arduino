@@ -4,7 +4,10 @@
             "name": "Mac",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/opt/homebrew/lib/avr/include"
+                "${workspaceFolder}/PN532",
+                "${workspaceFolder}/PN532_I2C",
+                "${workspaceFolder}/PN532_settings",
+                "${workspaceFolder}/PN532_settings/utility"
             ],
             "defines": [
                 "__AVR_ATmega328P__",

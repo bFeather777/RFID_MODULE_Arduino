@@ -23,4 +23,7 @@ CMakeFiles/NanoMaster.dir/main.cpp.obj: \
  /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C/PN532_I2C.h \
  /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532Interface.h \
  /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532.h \
- /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532Interface.h
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532/PN532Interface.h \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/Arduino.h \
+ /opt/homebrew/Cellar/avr-gcc@9/9.5.0/avr/include/string.h \
+ /Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/./score_library.h

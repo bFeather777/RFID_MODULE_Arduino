@@ -7,11 +7,11 @@ C_DEFINES = -DF_CPU=16000000UL
 
 C_INCLUDES = -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/. -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532 -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/NDEF -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility
 
-C_FLAGS =   -mmcu=atmega328p -mmcu=atmega328p -DF_CPU=16000000UL -Os -Wall
+C_FLAGS = -g   -mmcu=atmega328p -mmcu=atmega328p -DF_CPU=16000000UL -Os -Wall
 
 CXX_DEFINES = -DF_CPU=16000000UL
 
 CXX_INCLUDES = -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/. -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532 -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_I2C -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/NDEF -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings -I/Users/leorio0828/Projects/VS_Code/CPP_RFID_MODULE_ARDUINO_260407/PN532_settings/utility
 
-CXX_FLAGS =   -mmcu=atmega328p -mmcu=atmega328p -DF_CPU=16000000UL -Os -Wall
+CXX_FLAGS = -g   -mmcu=atmega328p -mmcu=atmega328p -DF_CPU=16000000UL -Os -Wall
 

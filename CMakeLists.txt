@@ -27,7 +27,23 @@ add_compile_options("-mmcu=${MCU}" "-DF_CPU=${F_CPU}" "-Os" "-Wall")
 add_link_options("-mmcu=${MCU}")
 
 # --- 5. 建立目標 ---
-add_executable(NanoMaster main.cpp)
+add_executable(NanoMaster 
+    main.cpp
+    PN532/PN532.cpp
+    PN532_I2C/PN532_I2C.cpp
+    
+    PN532_settings/Wire.cpp
+    PN532_settings/utility/twi.c
+)
+
+target_include_directories(NanoMaster PRIVATE 
+    . 
+    PN532 
+    PN532_I2C
+    NDEF
+    PN532_settings           # 讓編譯器找到 Wire.h
+    PN532_settings/utility   # 讓編譯器找到 twi.h
+)
 
 # --- 6. 終極自動化：一鍵燒錄 (make upload) ---
 add_custom_target(upload
@@ -36,3 +52,7 @@ add_custom_target(upload
     DEPENDS NanoMaster
     COMMENT "正在燒錄至 Nano 指揮塔... 請確認 LED 閃爍狀態"
 )
+
+# 針對 AVR 的編譯參數 (這部分通常在專案模板裡已經有了，確保有指定 MCU)
+add_definitions("-mmcu=atmega328p")
+add_definitions("-DF_CPU=16000000UL")
