@@ -9,6 +9,7 @@ enum SongID {
     PLAY_YOUR_NAME_ENGRAVED_HEREIN,
     PLAY_A_UNIQUE_FLOWER_IN_THE_WORLD,
     PLAY_LETS_NOT_LEAVE_OUR_YOUTH_BLANK,
+    PLAY_DISNEY,
     TEST_HAND,
 
     Song_ID_MAX,
@@ -24,7 +25,8 @@ struct CardMap {
 const CardMap cardLibrary[] = {
     {{0x41, 0xA6, 0x68, 0x55}, PLAY_YOUR_NAME_ENGRAVED_HEREIN}, // 盧廣仲 刻在我心底的名字
     {{0x93, 0xB6, 0x3B, 0x96}, PLAY_A_UNIQUE_FLOWER_IN_THE_WORLD}, // SMAP 世界上唯一的花
-    {{0x21, 0xF3, 0x03, 0x07}, PLAY_LETS_NOT_LEAVE_OUR_YOUTH_BLANK}, // SMAP 世界上唯一的花
+    {{0x21, 0xF3, 0x03, 0x07}, PLAY_LETS_NOT_LEAVE_OUR_YOUTH_BLANK}, // 城市少女，年輕不要留白
+    {{0x96, 0xEE, 0xE3, 0x3D}, PLAY_DISNEY}, // 城市少女，年輕不要留白
     {{0x31, 0xE6, 0xC3, 0x16}, TEST_HAND},
 };
 

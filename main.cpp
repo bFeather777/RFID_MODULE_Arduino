@@ -38,6 +38,25 @@ void UART_SendString(const char* s) {
     }
 }
 
+char UART_GetChar(void) {
+    // 監聽 UCSR0A 暫存器的 RXC0 位元，直到有資料進來
+    while (!(UCSR0A & (1 << RXC0))); 
+    return UDR0;
+}
+
+enum STATE_ORDER{
+
+    STATE_IDLE,
+    STATE_WAIT,
+    STATE_STOP,
+
+    STATE_MAX,
+
+
+
+
+};
+
 // 送出單一char
 void UART_SendChar(char c) {
     // 等待發送緩衝區準備好 (UDRE0 位元變為 1)
@@ -62,6 +81,22 @@ void UART_SendHex8(uint8_t val) {
 
 
 
+void UART_GetString(char* buffer, int max_len) {
+    int i = 0;
+    while (i < max_len - 1) {
+        char c = UART_GetChar();
+        
+        if (c == '\n' || c == '\r') { // 遇到換行或回車就停止
+            break;
+        }
+        buffer[i] = c;
+        i++;
+    }
+    buffer[i] = '\0'; // 在結尾加上字串結束符號
+}
+
+
+
 // --- 點歌邏輯：根據卡片 UID 發送指令 ---
 void Send_To_Pico(uint8_t* uid, uint8_t uidLength) {
    
@@ -80,17 +115,22 @@ void Send_To_Pico(uint8_t* uid, uint8_t uidLength) {
                 switch (cardLibrary[i].track) 
                 {
                     case PLAY_YOUR_NAME_ENGRAVED_HEREIN:
-                        UART_SendString("PLAY_YOUR_NAME_ENGRAVED_HEREIN\n");
+                        UART_SendString("PLAY_NAME_ENGRAVED\n");
                         bFound = true;
                         break;
 
                     case PLAY_A_UNIQUE_FLOWER_IN_THE_WORLD:
-                        UART_SendString("PLAY_A_UNIQUE_FLOWER_IN_THE_WORLD\n");
+                        UART_SendString("PLAY_FLOWER\n"); //把訊號縮短
                         bFound = true;
                         break;
 
                     case PLAY_LETS_NOT_LEAVE_OUR_YOUTH_BLANK:
-                        UART_SendString("PLAY_LETS_NOT_LEAVE_OUR_YOUTH_BLANK\n");
+                        UART_SendString("PLAY_YOUTH_BLANK\n");
+                        bFound = true;
+                        break;
+
+                    case PLAY_DISNEY:
+                        UART_SendString("PLAY_DISNEY\n");
                         bFound = true;
                         break;
 
@@ -101,6 +141,11 @@ void Send_To_Pico(uint8_t* uid, uint8_t uidLength) {
 
                         
                         break; // 
+
+                    default:
+                        bFound = true;
+
+                        break;
                 }
 
             }
@@ -134,15 +179,26 @@ void Send_To_Pico(uint8_t* uid, uint8_t uidLength) {
 
 
 int main(void) {
+
+    int current_state = STATE_IDLE;
+    char rx_buffer[32] = {0}; //接收到的緩衝區
+
+    //Serial.begin(9600);
+    UART_init(9600); //原始方法，設定傳輸的 BaudRate
     
-    UART_init(9600); //設定傳輸的 BaudRate
-    
-    _delay_ms(3000);
+    _delay_ms(2000);
+
+    // bool bool_sense_card;
+
+       bool bool_receive_end = false;
+    // bool_sense_card = true;
 
     sei(); // 1. 先把總開關打開
 
+        //UART_SendString("Power On...\n"); 
+
     // UART_init(9600);
-    //UART_SendString("Power On...\n"); 
+
 
     // 2. 初始化 I2C
     Wire.begin(); 
@@ -182,51 +238,112 @@ int main(void) {
     uint8_t uid[] = { 0, 0, 0, 0, 0, 0, 0 }; 
     uint8_t uidLength;
 
-    DDRB |= (1 << DDB5); // 設定 Pin 13 為輸出
+    // 設定 A0 (PC0) 為輸出
+    DDRC |= (1 << DDC0);
+
+    //UART_SendString("初始化完畢...\n");
 
     while (1) {
     // PORTB ^= (1 << PORTB5); // 閃爍 LED
     // _delay_ms(2000);
-
+        //UART_SendString("正在讀卡...\n");
         // digitalWrite(ledPin, HIGH); 
         // delay(500); // LED亮
         // digitalWrite(ledPin, LOW);
         // delay(500); // LED暗
 
+        switch(current_state)
+        {
+
+            case STATE_IDLE:
+                // 嘗試感應卡片 (非阻塞讀取)
+                //UART_SendString("嘗試感應卡片\n");
+                memset(uid, 0, sizeof(uid));
+                
+                success = nfc.readPassiveTargetID(PN532_MIFARE_ISO14443A, uid, &uidLength);
+
+                // 點亮 LED
+                PORTC |= (1 << PORTC0);
+                _delay_ms(900);
+               // 熄滅 LED
+                PORTC &= ~(1 << PORTC0);
+                //_delay_ms(300);
+
+                if (success) {
+                    // 找到卡片了！執行點歌邏輯
+                    
+                    // ////下面的這一行會顯示卡片資訊，註解掉是為了不要把它送給pico
+                    // UART_SendString("Card Detected! UID: ");
+
+                    // ////下面這個會顯示出卡片的8碼UID，註解掉是為了避免傳過去，以後要除錯再打開
+                    // for (uint8_t i = 0; i < uidLength; i++) {
+                    //     UART_SendHex8(uid[i]); // 呼叫自定義的 16 進位列印函式
+                    //     UART_SendString(" ");  // 每個 byte 之間加個空格方便閱讀
+                    // }
+                    // UART_SendString("\n");
+
+                    //_delay_ms(500);
+
+ 
+                    Send_To_Pico(uid, uidLength); //將資訊送到 Pico
+
+                    //點亮LED
+                    PORTC |= (1 << PORTC0);
+                    _delay_ms(3000);
+                    // 熄滅 LED
+                    PORTC &= ~(1 << PORTC0);
+                    //DEBUG_PRINT("送出指令碼");
+                    // digitalWrite(ledPin, HIGH); 
+                    // delay(5000); // LED亮五秒
+                    // digitalWrite(ledPin, LOW);
+
+                    // 延遲一段時間，避免同一張卡重複觸發
+                    
+                    current_state = STATE_WAIT;
+                    //bool_sense_card = false;
+                }
+
+                break;
+
+            case STATE_WAIT:
+
+                
+
+                while(!bool_receive_end)
+                {
+                    UART_GetString(rx_buffer, sizeof(rx_buffer));
+
+                     if (strcmp(rx_buffer, "PLAY_DONE") == 0) {
+                    // 收到播放結束訊號
+                    //點亮LED
+                    PORTC |= (1 << PORTC0);
+                    _delay_ms(2000);
+                    bool_receive_end = true;
+                    current_state = STATE_STOP;
+                    }
+
+                }
 
 
-        // 嘗試感應卡片 (非阻塞讀取)
-        //UART_SendString("嘗試感應卡片\n");
-        memset(uid, 0, sizeof(uid));
-        
-        success = nfc.readPassiveTargetID(PN532_MIFARE_ISO14443A, uid, &uidLength);
-
-        if (success) {
-            // 找到卡片了！執行點歌邏輯
+                break;
             
-            // ////下面的這一行會顯示卡片資訊，註解掉是為了不要把它送給pico
-            // UART_SendString("Card Detected! UID: ");
+            case STATE_STOP:
 
-            // ////下面這個會顯示出卡片的8碼UID，註解掉是為了避免傳過去，以後要除錯再打開
-            // for (uint8_t i = 0; i < uidLength; i++) {
-            //     UART_SendHex8(uid[i]); // 呼叫自定義的 16 進位列印函式
-            //     UART_SendString(" ");  // 每個 byte 之間加個空格方便閱讀
-            // }
-            // UART_SendString("\n");
+                // 熄滅 LED
+                PORTC &= ~(1 << PORTC0);
+                //_delay_ms(500);
 
-            //_delay_ms(500);
+                bool_receive_end = false; //還原回false;
 
+                current_state = STATE_IDLE;
 
-            Send_To_Pico(uid, uidLength); //將資訊送到 Pico
+                break;
 
-            // digitalWrite(ledPin, HIGH); 
-            // delay(5000); // LED亮五秒
-            // digitalWrite(ledPin, LOW);
-
-            // 延遲一段時間，避免同一張卡重複觸發
-            _delay_ms(2000);
-        }
+            
+        } 
     }
 
+    //UART_SendString("暫時這樣子吧，讓它不要重複讀卡兩次＠＠");
+
     return 0;
-}
+};
